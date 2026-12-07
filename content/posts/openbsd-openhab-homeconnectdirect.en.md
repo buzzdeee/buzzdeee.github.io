@@ -1,9 +1,9 @@
 ---
 title: "Home Connect Direct openHAB Binding – on OpenBSD"
 subtitle: "From the Home Connect App to Local Binding in a Single Weekend"
-date: 2026-12-06T21:50:33+01:00
-lastmod: 2026-12-06T21:50:33+01:00
-draft: true
+date: 2026-12-07T18:50:33+01:00
+lastmod: 2026-12-07T18:50:33+01:00
+draft: false
 description: "A thankfully short odyssey getting the Home Connect Direct Binding running on OpenBSD – including a Rust port and BoringSSL fixes."
 license: "MIT"
 images: [ "/images/home-connect-direct-openbsd.jpg", "/images/hcpd-in-action.png", "/images/bosch-dishwasher-thing-green.png", "/images/openhab-bosch-dishwasher.png" ]
