@@ -1,8 +1,8 @@
 ---
 title: "Homeconnect Direct openHAB Binding – unter OpenBSD"
 subtitle: "Von der Home-Connect-App bis zum lokalen Binding in einem Wochenende"
-date: 2026-12-07T18:50:33+01:00
-lastmod: 2026-12-07T18:50:33+01:00
+date: 2026-12-07T17:50:33+01:00
+lastmod: 2026-12-07T17:50:33+01:00
 draft: false
 description: "Glücklicherweise kurze Odyssee das Home Connect Direct Binding – inklusive Rust-Port und BoringSSL-Fixes unter OpenBSD ans laufen zu bringen."
 license: "MIT"
