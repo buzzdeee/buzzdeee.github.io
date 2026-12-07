@@ -9,7 +9,7 @@ license: "MIT"
 images: [ "/images/sonoff_openbsd.png", "/images/sonoff-dongle-max.jpeg", "/images/sonoff_dongle_zigbee2mqtt_connection_information.png", "/images/Zigbee2mqtt_frontend.png", "/images/wireshark_zigbee_decrypted.png" ]
 
 tags: ["OpenBSD", "Zigbee", "openHAB", "Zigbee2MQTT", "Sonoff"]
-categories: ["Smart Home"]
+categories: ["SmartHome"]
 
 featuredImage: "/images/sonoff_openbsd.png"
 featuredImagePreview: "/images/sonoff_openbsd.png"

@@ -8,8 +8,8 @@ description: "A deep dive into bypassing openHAB's native role limitations to cr
 license: "MIT"
 images: [ "/images/openhab-users-and-roles.png", /images/openhab-default-list-item-visibility-options.png ]
 
-tags: ["openHAB", "Smart Home", "Security"]
-categories: ["Smart Home", "Tutorials"]
+tags: ["openHAB", "SmartHome", "Security"]
+categories: ["SmartHome", "Tutorials"]
 
 featuredImage: "/images/openhab-users-and-roles.png"
 featuredImagePreview: "/images/openhab-users-and-roles.png"

@@ -8,8 +8,8 @@ description: "Ein Einblick in die Umgehung der nativen Rollenbeschränkungen von
 license: "MIT"
 images: [ "/images/openhab-users-and-roles.png", /images/openhab-default-list-item-visibility-options.png ]
 
-tags: ["openHAB", "Smart Home", "Security"]
-categories: ["Smart Home", "Tutorials"]
+tags: ["openHAB", "SmartHome", "Security"]
+categories: ["SmartHome", "Tutorials"]
 
 featuredImage: "/images/openhab-users-and-roles.png"
 featuredImagePreview: "/images/openhab-users-and-roles.png"

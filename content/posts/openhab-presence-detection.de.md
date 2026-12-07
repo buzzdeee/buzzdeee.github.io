@@ -9,7 +9,7 @@ license: "MIT"
 images: [ "/images/Crew_On_Deck.png", "/images/pingable_device.png", "/images/unifi_client.png", "/images/Group_kirk.png" ]
 
 tags: ["StarTrek", "openHAB", "SmartHome", "UniFi", "Präsenzerkennung"]
-categories: [ "Smart Home" ]
+categories: [ "SmartHome" ]
 
 featuredImage: "/images/Crew_On_Deck.png"
 featuredImagePreview: "/images/Crew_On_Deck.png"
