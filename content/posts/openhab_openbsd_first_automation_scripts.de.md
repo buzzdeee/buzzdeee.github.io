@@ -10,7 +10,7 @@ license: "MIT"
 images: [ "/images/openhab_first_automation_steps.jpg", "/images/sonoff-zigbee-devices.jpg", "/images/thermostat_window_sensor.png", "/images/presense_sensor_offce_lights.png", "/images/power_outlet_humidity_temp_sensor.png" ]
 
 tags: ["OpenBSD", "OpenHAB", "Zigbee", "Zigbee2MQTT", "JRuby", "Automation", "Sonoff"]
-categories: ["Smart Home", "OpenBSD"]
+categories: ["SmartHome", "OpenBSD"]
 
 featuredImage: "/images/openhab_first_automation_steps.jpg"
 featuredImagePreview: "/images/openhab_first_automation_steps.jpg"
