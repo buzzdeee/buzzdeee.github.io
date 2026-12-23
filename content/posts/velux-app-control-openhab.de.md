@@ -60,6 +60,8 @@ seo:
 
 ## Startschuss: Gratis-Gateway und große Hoffnungen
 
+Dies ist ein weiterer Artikel zum Thema Smart Home mit openHAB – ältere Beiträge findest du [hier](/categories/smarthome/)
+
 Im Sommer fiel mir auf der Fernbedienung ein Hinweis auf Home Automation auf, der mich direkt zu [https://www.velux.de/produkte/automatische-produkte/intelligente-steuerungen/kostenfreie-app-control](https://www.velux.de/produkte/automatische-produkte/intelligente-steuerungen/kostenfreie-app-control) führte. Normalerweise schlägt das Gateway mit 129 € zu Buche – für Velux Fenstertechnik Bestellungen nach dem 1.1.2025 bekommt man das Teil aber kostenlos \o/. Nach der Registrierung dauerte es ein wenig, bis es dann tatsächlich geliefert wurde. Anschließend lag das Gatway erst einmal eine Weile in Wartestellung, bis ich Zeit fand, es mir mal genauer anzuschauen.
 
 Zur Bestandsaufnahme der Hardware, die hier auf dem Tisch lag:

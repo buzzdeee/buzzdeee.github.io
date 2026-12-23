@@ -60,6 +60,8 @@ seo:
 
 ## Kickoff: Free Gateway and High Hopes
 
+This is another article about smart home automation with openHAB – you can find earlier posts [here](/en/categories/smarthome/)
+
 Over the summer, I spotted a home automation note on my remote control that pointed straight to [https://www.velux.de/produkte/automatische-produkte/intelligente-steuerungen/kostenfreie-app-control](https://www.velux.de/produkte/automatische-produkte/intelligente-steuerungen/kostenfreie-app-control). Normally the gateway sets you back €129, but for VELUX window hardware orders placed after January 1, 2025, you can get it for free \o/. After registering, it took a little while to arrive, and then the gateway sat in standby for a bit until I finally had time to take a closer look.
 
 Here is the hardware inventory sitting on my bench:
